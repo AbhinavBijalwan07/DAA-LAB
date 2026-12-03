@@ -1,0 +1,10 @@
+#include<iostream>
+using namespace std;
+int main(){
+    int age = 18;   //int stores integer values only
+    float percentage = 71.4; //float stores decimal value
+    char grade='a';   //char stores a single character value
+bool pass = true;      // bool use for true or false
+cout << "age";
+return 0;
+}
